@@ -1,0 +1,134 @@
+{
+  "theme": "light",
+  "archetype": "6 (Vibrant Play)",
+  "design_philosophy": "A modern, colorful, mobile-first landing page tailored for parents in Bangladesh. The design will use soft pastel colors (purple, orange, white) to evoke a friendly, educational, and trustworthy vibe. The UI will feature rounded corners, soft shadows, playful floating animations, and clear CTAs for WhatsApp and Facebook, prioritizing frictionless communication.",
+  "typography": {
+    "fonts": [
+      {
+        "name": "Fredoka",
+        "type": "heading",
+        "weights": ["600", "700"],
+        "purpose": "H1, H2, H3, and major buttons for a playful, kid-friendly look."
+      },
+      {
+        "name": "Nunito",
+        "type": "body",
+        "weights": ["400", "600"],
+        "purpose": "Body text, descriptions, and small labels for high legibility."
+      }
+    ],
+    "scale": {
+      "h1": "text-4xl md:text-5xl lg:text-6xl tracking-tight leading-tight",
+      "h2": "text-3xl md:text-4xl lg:text-5xl tracking-tight",
+      "h3": "text-xl md:text-2xl font-semibold",
+      "h4": "text-lg md:text-xl font-semibold",
+      "body": "text-base md:text-lg text-gray-700",
+      "small": "text-sm text-gray-500"
+    }
+  },
+  "colors": {
+    "primary": {
+      "DEFAULT": "#9b87f5",
+      "light": "#e5deff",
+      "dark": "#7e69ab",
+      "foreground": "#ffffff"
+    },
+    "secondary": {
+      "DEFAULT": "#FFB23F",
+      "light": "#ffe8c4",
+      "dark": "#d98f26",
+      "foreground": "#ffffff"
+    },
+    "background": {
+      "DEFAULT": "#ffffff",
+      "alt": "#F8F7FF"
+    },
+    "surface": {
+      "glass": "bg-white/80 backdrop-blur-xl border border-white/40",
+      "card": "bg-white border-2 border-primary/10"
+    },
+    "text": {
+      "main": "#333333",
+      "muted": "#666666"
+    },
+    "accents": {
+      "mint": "#06D6A0",
+      "pink": "#FF99C8",
+      "whatsapp": "#25D366",
+      "messenger": "#0084FF"
+    }
+  },
+  "spacing_and_layout": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_padding": "py-16 md:py-24",
+    "border_radius": {
+      "card": "rounded-3xl",
+      "button": "rounded-full",
+      "badge": "rounded-full"
+    },
+    "shadows": {
+      "soft": "shadow-[0_8px_30px_rgb(155,135,245,0.1)]",
+      "hover": "hover:shadow-[0_20px_40px_rgb(155,135,245,0.2)] hover:-translate-y-1 transition-all duration-300"
+    }
+  },
+  "animations": {
+    "float": "animate-in slide-in-from-bottom-4 duration-1000",
+    "bounce_slow": "animate-bounce duration-[3000ms]",
+    "hover_card": "transition-transform duration-300 hover:scale-[1.02]",
+    "button_pulse": "hover:animate-pulse"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white font-fredoka rounded-full px-8 py-4 shadow-soft hover:shadow-hover hover:bg-primary-dark transition-all",
+      "secondary": "bg-secondary text-white font-fredoka rounded-full px-8 py-4 shadow-soft hover:shadow-hover hover:bg-secondary-dark transition-all",
+      "whatsapp": "bg-[#25D366] text-white font-fredoka rounded-full px-6 py-3 shadow-soft hover:shadow-hover transition-all flex items-center gap-2",
+      "messenger": "bg-[#0084FF] text-white font-fredoka rounded-full px-6 py-3 shadow-soft hover:shadow-hover transition-all flex items-center gap-2"
+    },
+    "cards": {
+      "product": "bg-white rounded-3xl p-4 shadow-soft border-2 border-transparent hover:border-primary/20 transition-all flex flex-col h-full overflow-hidden",
+      "testimonial": "bg-primary/5 rounded-3xl p-6 sm:p-8 shadow-sm relative",
+      "feature": "bg-white rounded-3xl p-6 shadow-soft text-center flex flex-col items-center gap-4 hover:-translate-y-2 transition-transform"
+    }
+  },
+  "media": {
+    "brand": {
+      "logo": "https://customer-assets.emergentagent.com/job_07f88b74-1253-4432-a357-d3691332d5da/artifacts/wadvhov7_file_000000009290724697351353a8a984cc.png",
+      "hero_banner": "https://customer-assets.emergentagent.com/job_07f88b74-1253-4432-a357-d3691332d5da/artifacts/uohm8o1v_file_000000006998724388632c5692808d1e.png",
+      "description": "Provided logo and main hero banner artwork. Must be featured prominently."
+    },
+    "backgrounds": {
+      "clouds_pattern": "https://static.prod-images.emergentagent.com/jobs/07f88b74-1253-4432-a357-d3691332d5da/images/5625b1301ea60696b45a6d363748787492f102d5cfd29f34467faee5973f9cae.png",
+      "description": "Use as a low-opacity background overlay in the Hero and About sections to create a playful atmosphere."
+    },
+    "products": {
+      "wooden_toys": [
+        "https://images.unsplash.com/photo-1685358259043-a367462adf15?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHw0fHx3b29kZW4lMjBlZHVjYXRpb25hbCUyMGtpZHMlMjB0b3lzfGVufDB8fHx8MTc3ODI2NDIzMHww&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1649843263763-c7a9e29d5ea2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwzfHx3b29kZW4lMjBlZHVjYXRpb25hbCUyMGtpZHMlMjB0b3lzfGVufDB8fHx8MTc3ODI2NDIzMHww&ixlib=rb-4.1.0&q=85"
+      ],
+      "montessori_puzzle": [
+        "https://images.unsplash.com/photo-1774464593838-85b320eb7453?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwyfHx3b29kZW4lMjBlZHVjYXRpb25hbCUyMGtpZHMlMjB0b3lzfGVufDB8fHx8MTc3ODI2NDIzMHww&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1655721529468-d0d81b2dc489?crop=entropy&cs=srgb&fm=jpg&ixid=M3w7NTY2NzF8MHwxfHNlYXJjaHwyfHxjb2xvcmZ1bCUyMGtpZHMlMjBwdXp6bGUlMjB0b3lzfGVufDB8fHx8MTc3ODI2NDI0M3ww&ixlib=rb-4.1.0&q=85"
+      ],
+      "stem_blocks": [
+        "https://images.unsplash.com/photo-1670331659678-f050b228f660?crop=entropy&cs=srgb&fm=jpg&ixid=M3w7NTY2NzF8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMGtpZHMlMjBwdXp6bGUlMjB0b3lzfGVufDB8fHx8MTc3ODI2NDI0M3ww&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1769700016169-a3aff2356663?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxzdGVtJTIwYnVpbGRpbmclMjBibG9ja3MlMjB0b3lzfGVufDB8fHx8MTc3ODI2NDI0M3ww&ixlib=rb-4.1.0&q=85"
+      ]
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "strategy": "Use filled variants or rounded strokes. Add soft colorful backgrounds behind icons in the 'Why Choose Us' section."
+  },
+  "instructions_to_main_agent": [
+    "1. Setup tailwind configuration with the provided colors (primary, secondary, accents).",
+    "2. Import Google Fonts: 'Fredoka' and 'Nunito'. Set font-sans to Nunito and font-heading to Fredoka.",
+    "3. Build a mobile-first responsive layout (important for Facebook traffic in BD).",
+    "4. Navigation: Sticky Glassmorphism header with the brand logo and 'Order on WhatsApp' CTA.",
+    "5. Hero Section: Split layout. Left side: Text ('Quality Toys for Smart Little Learners') and dual CTAs (WhatsApp, Facebook). Right side: The provided `hero_banner` artwork. Use the `clouds_pattern` as a soft background overlay.",
+    "6. Product Catalog: Create a filterable grid (All, Educational, Montessori, Wooden, Puzzle, STEM). Use the provided Unsplash product images. Cards must have rounded-3xl corners, the product title, BDT price, category badge, and a WhatsApp Order button.",
+    "7. Why Choose Us: Grid of 6 features with Lucide icons (ShieldCheck, Truck, Heart, Tag, Brain, Phone).",
+    "8. Floating Action Buttons: Implement sticky bottom-right WhatsApp button, and bottom-left Messenger button. Ensure they don't block footer links on mobile.",
+    "9. Add `data-testid` to all CTAs, navigation links, and product filter buttons.",
+    "10. Make sure the overall vibe is very soft, bubbly, and playful using generous padding (py-16 to py-24), large border radii, and soft purple/orange tones."
+  ]
+}

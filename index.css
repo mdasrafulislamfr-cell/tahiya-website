@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Nunito', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: #ffffff;
+    color: #2b2540;
+}
+
+@layer base {
+    :root {
+        --background: 0 0% 100%;
+        --foreground: 252 30% 15%;
+        --card: 0 0% 100%;
+        --card-foreground: 252 30% 15%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 252 30% 15%;
+        --secondary: 0 0% 96.1%;
+        --secondary-foreground: 0 0% 9%;
+        --muted: 252 20% 96%;
+        --muted-foreground: 252 10% 45%;
+        --accent: 252 40% 96%;
+        --accent-foreground: 252 30% 15%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 252 30% 92%;
+        --input: 252 30% 92%;
+        --ring: 252 60% 70%;
+        --radius: 1rem;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+    h1, h2, h3, h4, h5 {
+        font-family: 'Fredoka', system-ui, sans-serif;
+        letter-spacing: -0.01em;
+    }
+}
+
+/* Cloud / star decorative bg */
+.bg-clouds {
+    background-image:
+        radial-gradient(circle at 10% 20%, rgba(155, 135, 245, 0.10) 0, transparent 18%),
+        radial-gradient(circle at 80% 10%, rgba(255, 178, 63, 0.10) 0, transparent 16%),
+        radial-gradient(circle at 70% 80%, rgba(90, 183, 255, 0.10) 0, transparent 18%),
+        radial-gradient(circle at 20% 90%, rgba(255, 153, 200, 0.10) 0, transparent 18%);
+}
+
+.bg-grid-soft {
+    background-image:
+        linear-gradient(rgba(155,135,245,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(155,135,245,0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+::selection {
+    background: #9b87f5;
+    color: #fff;
+}
+
+/* Hide scrollbar for filter row on mobile */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@layer base {
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+    [data-debug-wrapper="true"] > * {
+        margin-left: inherit;
+        margin-right: inherit;
+        margin-top: inherit;
+        margin-bottom: inherit;
+        padding-left: inherit;
+        padding-right: inherit;
+        padding-top: inherit;
+        padding-bottom: inherit;
+        column-gap: inherit;
+        row-gap: inherit;
+        gap: inherit;
+        border-left-width: inherit;
+        border-right-width: inherit;
+        border-top-width: inherit;
+        border-bottom-width: inherit;
+        border-left-style: inherit;
+        border-right-style: inherit;
+        border-top-style: inherit;
+        border-bottom-style: inherit;
+        border-left-color: inherit;
+        border-right-color: inherit;
+        border-top-color: inherit;
+        border-bottom-color: inherit;
+    }
+}
